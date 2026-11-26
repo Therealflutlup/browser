@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Suche">
+        <ListPreference
+            android:key="search_engine"
+            android:title="Suchmaschine"
+            android:entries="@array/search_names"
+            android:entryValues="@array/search_values"
+            android:defaultValue="https://duckduckgo.com/?q=%s"
+            app:useSimpleSummaryProvider="true" />
+        <EditTextPreference
+            android:key="custom_search"
+            android:title="Eigene Suchadresse"
+            android:dialogMessage="Adresse mit %s als Platzhalter für den Suchbegriff, z. B. https://example.org/?q=%s"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Aussehen">
+        <ListPreference
+            android:key="theme"
+            android:title="Design"
+            android:entries="@array/theme_names"
+            android:entryValues="@array/theme_values"
+            android:defaultValue="system"
+            app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            android:key="accent"
+            android:title="Akzentfarbe"
+            android:entries="@array/accent_names"
+            android:entryValues="@array/accent_values"
+            android:defaultValue="#FF6B00"
+            app:useSimpleSummaryProvider="true" />
+        <ListPreference
+            android:key="text_zoom"
+            android:title="Textgröße auf Webseiten"
+            android:entries="@array/zoom_names"
+            android:entryValues="@array/zoom_values"
+            android:defaultValue="100"
+            app:useSimpleSummaryProvider="true" />
+        <SwitchPreferenceCompat
+            android:key="dark_pages"
+            android:title="Webseiten abdunkeln"
+            android:summary="Funktioniert im dunklen Design und nur, wenn die WebView es unterstützt."
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Startseite">
+        <EditTextPreference
+            android:key="homepage"
+            android:title="Startseite"
+            android:dialogMessage="Leer lassen für die Schnellzugriff-Seite (Speed Dial)."
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Browser">
+        <SwitchPreferenceCompat
+            android:key="javascript"
+            android:title="JavaScript"
+            android:defaultValue="true" />
+        <SwitchPreferenceCompat
+            android:key="desktop_mode"
+            android:title="Desktop-Seite anfordern"
+            android:defaultValue="false" />
+        <SwitchPreferenceCompat
+            android:key="block_ads"
+            android:title="Einfacher Werbeblocker"
+            android:summary="Blockiert eine kleine Liste bekannter Werbe- und Tracking-Domains."
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Berechtigungen">
+        <Preference
+            android:key="admin"
+            android:title="Geräteadmin-Rechte (optional)" />
+    </PreferenceCategory>
+</PreferenceScreen>

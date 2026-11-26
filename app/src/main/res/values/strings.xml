@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">SimpleBrowser</string>
+    <string name="intro_title">Willkommen!</string>
+    <string name="intro_text">Das ist ein einfacher, anpassbarer Browser. Suchmaschine, Design und Farbe kannst du in den Einstellungen ändern.\n\nOptional kannst du Geräteadministrator-Rechte erteilen. Sie sind später für Updates vorgesehen.\n\nWichtig: Die Adminrechte werden aktuell noch für NICHTS benutzt. Die App funktioniert genauso ohne sie, und du kannst sie jederzeit in den Einstellungen oder in Android wieder entziehen.</string>
+    <string name="admin_reason">Optional, für zukünftige Updates. Aktuell ohne Funktion.</string>
+    <string name="btn_admin">Adminrechte erteilen (optional)</string>
+    <string name="btn_skip">Ohne Adminrechte fortfahren</string>
+    <string name="admin_active">Aktiv – wird aktuell für nichts benutzt. Tippen zum Entziehen.</string>
+    <string name="admin_inactive">Nicht aktiv. Optional und aktuell ohne Funktion. Tippen zum Erteilen.</string>
+</resources>

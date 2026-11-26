@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="4dp" android:paddingEnd="4dp">
+
+        <TextView
+            android:id="@+id/btnHome"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:gravity="center" android:text="⌂" android:textSize="24sp"
+            android:contentDescription="Startseite"
+            android:clickable="true" android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+
+        <EditText
+            android:id="@+id/urlBar"
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="URL oder Suchbegriff"
+            android:inputType="textUri" android:imeOptions="actionGo"
+            android:singleLine="true" android:selectAllOnFocus="true" />
+
+        <TextView
+            android:id="@+id/btnMenu"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:gravity="center" android:text="⋮" android:textSize="24sp"
+            android:contentDescription="Menü"
+            android:clickable="true" android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/accentLine"
+        android:layout_width="match_parent" android:layout_height="2dp" />
+
+    <ProgressBar
+        android:id="@+id/progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="3dp"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <WebView
+            android:id="@+id/webView"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:visibility="gone" />
+
+        <GridView
+            android:id="@+id/speedDial"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:numColumns="3" android:padding="16dp"
+            android:horizontalSpacing="8dp" android:verticalSpacing="8dp"
+            android:clipToPadding="false" />
+    </FrameLayout>
+</LinearLayout>

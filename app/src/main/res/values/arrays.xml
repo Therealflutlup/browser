@@ -1,0 +1,63 @@
+<resources>
+    <string-array name="search_names">
+        <item>DuckDuckGo</item>
+        <item>Google</item>
+        <item>Bing</item>
+        <item>Brave Search</item>
+        <item>Ecosia</item>
+        <item>Startpage</item>
+        <item>Qwant</item>
+        <item>Eigene (siehe unten)</item>
+    </string-array>
+    <string-array name="search_values">
+        <item>https://duckduckgo.com/?q=%s</item>
+        <item>https://www.google.com/search?q=%s</item>
+        <item>https://www.bing.com/search?q=%s</item>
+        <item>https://search.brave.com/search?q=%s</item>
+        <item>https://www.ecosia.org/search?q=%s</item>
+        <item>https://www.startpage.com/do/search?q=%s</item>
+        <item>https://www.qwant.com/?q=%s</item>
+        <item>custom</item>
+    </string-array>
+
+    <string-array name="theme_names">
+        <item>Systemstandard</item>
+        <item>Hell</item>
+        <item>Dunkel</item>
+    </string-array>
+    <string-array name="theme_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="accent_names">
+        <item>Orange</item>
+        <item>Rot</item>
+        <item>Blau</item>
+        <item>Grün</item>
+        <item>Violett</item>
+        <item>Pink</item>
+    </string-array>
+    <string-array name="accent_values">
+        <item>#FF6B00</item>
+        <item>#E53935</item>
+        <item>#1E88E5</item>
+        <item>#43A047</item>
+        <item>#8E24AA</item>
+        <item>#D81B60</item>
+    </string-array>
+
+    <string-array name="zoom_names">
+        <item>Klein</item>
+        <item>Normal</item>
+        <item>Groß</item>
+        <item>Sehr groß</item>
+    </string-array>
+    <string-array name="zoom_values">
+        <item>85</item>
+        <item>100</item>
+        <item>120</item>
+        <item>150</item>
+    </string-array>
+</resources>
